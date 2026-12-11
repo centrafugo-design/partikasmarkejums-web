@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ingredimark – Pārtikas produktu marķēšana</title>
+
+  <meta name="description" content="Profesionāli pārtikas produktu marķēšanas risinājumi – no idejas līdz gatavai etiķetei. Marķējuma izveide, pārbaude un konsultācijas.">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-content">
+
+      <a href="#sakums" class="logo">
+        <span class="logo-name">Ingredimark</span>
+        <span class="logo-tagline">PĀRTIKAS MARĶĒŠANA UN DIZAINS</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Galvenā izvēlne">
+        <a href="#pakalpojumi">Pakalpojumi</a>
+        <a href="#kam-palidzem">Kam palīdzam</a>
+        <a href="#par-mums">Par Ingredimark</a>
+        <a href="#kontakti">Kontakti</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="sakums">
+      <div class="container hero-content">
+
+        <p class="eyebrow">PĀRTIKAS PRODUKTU MARĶĒŠANA</p>
+
+        <h1>
+          Profesionāli pārtikas produktu marķēšanas risinājumi –
+          no idejas līdz gatavai etiķetei.
+        </h1>
+
+        <p class="hero-description">
+          Palīdzam pārtikas uzņēmumiem izveidot, pārbaudīt un
+          pilnveidot produktu marķējumu. Pārdomāti risinājumi,
+          precizitāte un profesionāla pieeja katram produktam.
+        </p>
+
+        <a href="#kontakti" class="button">
+          Pieteikties konsultācijai
+        </a>
+
+      </div>
+    </section>
+
+    <section class="section" id="pakalpojumi">
+      <div class="container">
+
+        <p class="eyebrow">KO MĒS PIEDĀVĀJAM</p>
+        <h2>Pārtikas marķēšanas pakalpojumi</h2>
+
+        <p class="section-intro">
+          Palīdzam dažādos produkta marķēšanas posmos –
+          no sākotnējās ieceres līdz gatavam marķējuma risinājumam.
+        </p>
+
+        <div class="service-grid">
+
+          <article class="service-card">
+            <h3>Marķējuma izveide</h3>
+            <p>
+              Jaunu pārtikas produktu marķējuma izstrāde,
+              nepieciešamās informācijas apkopošana un
+              etiķetes satura sagatavošana.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Marķējuma pārbaude</h3>
+            <p>
+              Esošā produktu marķējuma izvērtēšana,
+              neatbilstību identificēšana un ieteikumi
+              nepieciešamajiem uzlabojumiem.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Marķējuma labošana</h3>
+            <p>
+              Esošo etiķešu satura pilnveidošana un
+              nepieciešamo labojumu sagatavošana.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Konsultācijas</h3>
+            <p>
+              Atbalsts jautājumos, kas saistīti ar pārtikas
+              produktu marķēšanu un etiķetēs norādāmo informāciju.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Importēto produktu marķēšana</h3>
+            <p>
+              Latvijā tirgojamo importēto pārtikas produktu
+              marķējuma sagatavošana latviešu valodā.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Etiķešu dizains</h3>
+            <p>
+              Etiķešu un iepakojuma vizuālā noformējuma
+              izstrāde sadarbībā ar dizaina partneri.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="kam-palidzem">
+      <div class="container">
+
+        <p class="eyebrow">MŪSU KLIENTI</p>
+        <h2>Kam palīdzam?</h2>
+
+        <div class="audience-grid">
+          <div>
+            <h3>Mājražotājiem un mazajiem uzņēmumiem</h3>
+            <p>
+              Atbalsts produktu marķējuma sagatavošanā,
+              lai varētu droši virzīt savu produktu tirgū.
+            </p>
+          </div>
+
+          <div>
+            <h3>Pārtikas ražotājiem</h3>
+            <p>
+              Marķējuma izveide, pārbaude un pilnveidošana
+              dažāda mēroga pārtikas ražošanas uzņēmumiem.
+            </p>
+          </div>
+
+          <div>
+            <h3>Importētājiem un tirgotājiem</h3>
+            <p>
+              Palīdzība produktu marķējuma sagatavošanā
+              Latvijas tirgum.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="par-mums">
+      <div class="container">
+
+        <p class="eyebrow">PAR INGREDIMARK</p>
+        <h2>Kompetence, precizitāte un pārdomāti risinājumi</h2>
+
+        <p class="section-intro">
+          Ingredimark apvieno zināšanas par pārtikas produktu
+          marķēšanu ar praktisku pieeju katra klienta vajadzībām.
+          Mūsu mērķis ir palīdzēt izveidot skaidru, pārdomātu
+          un konkrētajam produktam atbilstošu marķējumu.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontakti">
+      <div class="container">
+
+        <p class="eyebrow">SAZINIETIES AR MUMS</p>
+        <h2>Vajadzīga palīdzība ar produkta marķējumu?</h2>
+
+        <p>
+          Aprakstiet savu vajadzību, un kopīgi meklēsim
+          piemērotāko risinājumu.
+        </p>
+
+        <p class="contact-note">
+          Kontaktinformāciju un pieteikuma iespējas pievienosim
+          nākamajā izstrādes posmā.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Ingredimark. Visas tiesības aizsargātas.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
