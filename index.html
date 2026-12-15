@@ -12,6 +12,76 @@
   <meta name="theme-color" content="#43845A">
 
   <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Eleganta MaxMor dizaina vizītkarte */
+    .design-highlight {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 48px 32px;
+      min-height: 250px;
+      text-align: center;
+      background: linear-gradient(145deg, #f8faf6, #edf3eb);
+      border: 1px solid rgba(67, 132, 90, 0.22);
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(38, 67, 45, 0.07);
+      overflow: hidden;
+    }
+
+    .design-highlight::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 18%;
+      right: 18%;
+      height: 3px;
+      background: #43845A;
+      border-radius: 0 0 4px 4px;
+    }
+
+    .design-company {
+      color: #43845A;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .design-name {
+      color: #263b2d;
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      line-height: 1.25;
+    }
+
+    .design-role {
+      color: #718174;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .design-highlight::after {
+      content: "";
+      width: 42px;
+      height: 1px;
+      margin-top: 5px;
+      background: #9E3039;
+      opacity: 0.75;
+    }
+
+    @media (max-width: 600px) {
+      .design-highlight {
+        min-height: 210px;
+        padding: 36px 22px;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -538,22 +608,26 @@
 
         try {
           const formData = new FormData(contactForm);
+          const formObject = Object.fromEntries(formData.entries());
 
           const response = await fetch(
             "https://formsubmit.co/ajax/rudzitis.aivars@inbox.lv",
             {
               method: "POST",
-              body: formData,
               headers: {
+                "Content-Type": "application/json",
                 "Accept": "application/json"
-              }
+              },
+              body: JSON.stringify(formObject)
             }
           );
 
           const result = await response.json();
 
-          if (!response.ok || !(result.success === true || result.success === "true")) {
-            throw new Error("Pieteikumu neizdevās nosūtīt.");
+          if (!response.ok || String(result.success) !== "true") {
+            throw new Error(
+              result.message || "Pieteikumu neizdevās nosūtīt."
+            );
           }
 
           contactForm.reset();
@@ -562,6 +636,8 @@
             "Paldies! Jūsu pieteikums ir nosūtīts. Sazināsimies ar jums.";
 
         } catch (error) {
+          console.error("Formas nosūtīšanas kļūda:", error);
+
           formStatus.textContent =
             "Atvainojiet, pieteikumu šobrīd neizdevās nosūtīt. Lūdzu, mēģiniet vēlreiz vai sazinieties ar mums pa tālruni.";
 
