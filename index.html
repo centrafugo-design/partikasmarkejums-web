@@ -1,19 +1,116 @@
-
 <!DOCTYPE html>
 <html lang="lv">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Ingredimark – profesionāla pārtikas produktu marķēšana</title>
+  <title>Pārtikas produktu marķēšana un etiķešu pārbaude | Ingredimark</title>
 
   <meta name="description" content="Profesionāli pārtikas produktu marķēšanas risinājumi – marķējuma izveide, audits, pārbaude, labošana, importēto produktu marķēšana un etiķešu dizains.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://partikasmarkejums.lv/">
 
   <meta name="theme-color" content="#43845A">
 
+  <!-- Ikonas (Google meklēšana, pārlūka cilne, telefona sākuma ekrāns) -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/assets/site.webmanifest">
+
+  <!-- Priekšskatījums, kad saiti dalās Facebook, LinkedIn, WhatsApp u. c. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="lv_LV">
+  <meta property="og:site_name" content="Ingredimark">
+  <meta property="og:url" content="https://partikasmarkejums.lv/">
+  <meta property="og:title" content="Ingredimark – pārtikas produktu marķēšana">
+  <meta property="og:description" content="Marķējuma izveide, audits pirms drukas, pārbaude, labošana, importēto produktu marķēšana un etiķešu dizains.">
+  <meta property="og:image" content="https://partikasmarkejums.lv/assets/og-attels.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ingredimark logo un pārtikas produkta etiķete">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Strukturētie dati Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://partikasmarkejums.lv/#website",
+        "url": "https://partikasmarkejums.lv/",
+        "name": "Ingredimark",
+        "alternateName": "Ingredimark – pārtikas marķēšana",
+        "inLanguage": "lv"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://partikasmarkejums.lv/#organization",
+        "name": "Ingredimark",
+        "url": "https://partikasmarkejums.lv/",
+        "logo": "https://partikasmarkejums.lv/assets/icon-512.png",
+        "image": "https://partikasmarkejums.lv/assets/og-attels.jpg",
+        "description": "Pārtikas produktu marķējuma izveide, audits pirms drukas, pārbaude, labošana, importēto produktu marķēšana, konsultācijas un etiķešu dizains.",
+        "telephone": "+37126987327",
+        "areaServed": { "@type": "Country", "name": "Latvija" },
+        "knowsLanguage": ["lv"],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "Pārtikas produktu marķēšana",
+            "telephone": "+37126987327",
+            "availableLanguage": ["lv"]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "Etiķešu un iepakojuma dizains",
+            "telephone": "+37129564649",
+            "availableLanguage": ["lv"]
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Pakalpojumi",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marķējuma izveide" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marķējuma audits pirms drukas" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marķējuma pārbaude" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marķējuma labošana" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Importēto produktu marķēšana" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Konsultācijas par pārtikas marķējumu" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Etiķešu un iepakojuma dizains" } }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preload" as="image" href="assets/galvenais-attels.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
 
   <style>
+    /* Logo galvenē un kājenē */
+    .logo-image {
+      display: block;
+      height: 58px;
+      width: auto;
+    }
+
+    .footer-logo-image {
+      display: block;
+      height: 52px;
+      width: auto;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 600px) {
+      .logo-image {
+        height: 48px;
+      }
+    }
+
     /* Eleganta MaxMor dizaina vizītkarte */
     .design-highlight {
       position: relative;
@@ -82,7 +179,7 @@
       }
     }
 
-    /* Ingredimark sākumdaļas fotogrāfija */
+    /* Ingredimark sākumdaļas attēls */
     .hero-visual-layout {
       display: grid;
       grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
@@ -97,22 +194,12 @@
 
     .hero-product-image {
       width: 100%;
+      height: auto;
       aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
       border-radius: 16px;
       box-shadow: 0 14px 36px rgba(38, 67, 45, 0.12);
-    }
-
-    .hero-photo-credit {
-      margin-top: 9px;
-      font-size: 11px;
-      color: #718174;
-      text-align: right;
-    }
-
-    .hero-photo-credit a {
-      color: inherit;
     }
 
     @media (max-width: 700px) {
@@ -133,8 +220,12 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#sakums" class="logo" aria-label="Ingredimark sākums">
-        <span class="logo-name">Ingredimark</span>
-        <span class="logo-caption">PĀRTIKAS MARĶĒŠANA</span>
+        <img
+          class="logo-image"
+          src="assets/logo.svg"
+          alt="Ingredimark – pārtikas marķēšana"
+          width="367"
+          height="76">
       </a>
 
       <nav class="main-nav" aria-label="Galvenā izvēlne">
@@ -153,7 +244,7 @@
       <div class="container hero-content hero-visual-layout">
 
         <div class="hero-copy">
-          <p class="eyebrow">INGREDIMARK</p>
+          <p class="eyebrow">PĀRTIKAS PRODUKTU MARĶĒŠANA</p>
           <h1>Marķējums – pārtikas preces vizītkarte.</h1>
 
           <p class="hero-subtitle">
@@ -173,19 +264,17 @@
         </div>
 
         <div class="hero-visual">
-          <img
-            class="hero-product-image"
-            src="https://images.unsplash.com/photo-1616349211208-de138f2c51c0?auto=format&fit=crop&fm=jpg&q=85&w=1200"
-            alt="Pārtikas produkta pudele ar zaļu etiķeti"
-            loading="eager"
-            fetchpriority="high">
-
-          <p class="hero-photo-credit">
-            Fotogrāfija:
-            <a href="https://unsplash.com/photos/green-and-white-labeled-bottle-ULKb5cW5vq4"
-               target="_blank"
-               rel="noopener noreferrer">Unsplash</a>
-          </p>
+          <picture>
+            <source srcset="assets/galvenais-attels.webp" type="image/webp">
+            <img
+              class="hero-product-image"
+              src="assets/galvenais-attels.jpg"
+              alt="Pārtikas produkta burka ar etiķeti, kurā atzīmētas pārbaudītas sastāvdaļas ar izceltiem alergēniem, uzturvērtības deklarācija un neto daudzums"
+              width="1600"
+              height="1200"
+              loading="eager"
+              fetchpriority="high">
+          </picture>
         </div>
 
       </div>
@@ -637,7 +726,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a href="#sakums" class="footer-logo">Ingredimark</a>
+      <a href="#sakums" class="footer-logo" aria-label="Ingredimark sākums">
+        <img
+          class="footer-logo-image"
+          src="assets/logo-balts.svg"
+          alt="Ingredimark"
+          width="367"
+          height="76"
+          loading="lazy">
+      </a>
 
       <p>
         Profesionāli pārtikas produktu marķēšanas risinājumi –
@@ -645,7 +742,7 @@
       </p>
 
       <p class="copyright">
-        © <span id="current-year">2026</span> Ingredimark.
+        © <span id="year">2026</span> Ingredimark.
         Visas tiesības aizsargātas.
       </p>
     </div>
