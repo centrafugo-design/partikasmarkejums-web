@@ -379,6 +379,10 @@ a {
   box-shadow: var(--shadow);
 }
 
+.news-card + .news-card {
+  margin-top: 28px;
+}
+
 .news-date {
   color: var(--red);
   font-weight: 800;
